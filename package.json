@@ -1,0 +1,14 @@
+
+{
+  "name": "bilou-ai",
+  "version": "1.0.0",
+  "description": "BILOU AI WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest"
+  }
+}
